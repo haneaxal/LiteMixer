@@ -1,0 +1,177 @@
+; =============================================================================
+;  Viking - "The Ember Knot"                             needs LiteMixer 1.4
+; =============================================================================
+;  The window IS a knot: bone ribbons woven on black, like an old ink print. A dragon
+;  (top left) and a snake (bottom right) run through it and bite each other's tails.
+;  Inside hangs an old parchment that burns away over the hearth fire.
+;  The signs in the knot are two single runes: F for fire, M for mixer.
+;  All pictures are original and made in code (tools\themeart\viking\build.py).
+;
+;  Sizes that belong together, change them only as a group:
+;    side pictures repeat every 90 px  = height of one List row  (68 + meter_thickness)
+;    top and bottom repeat every 40 px = a third of one Console strip step (79 + 21 + 12 + 8)
+;    min_height 708 = 240 (header) + 3 x 90 + 198 (footer)
+;  So the knot is never cut, and it keeps its shape in every List and Console size.
+; =============================================================================
+[theme]
+name = Viking
+author = LiteMixer
+description = A bone knot on black: dragon and snake guard a burning parchment
+format = 1
+preview = preview.png
+
+[colors]
+background = 17100B
+panels = 15100C
+accent = FFA84A
+fills = DCC79C
+text = F0E4C6
+muted = BCAB88
+meter = FF8A2C
+warning = FF7A3C
+
+[style]
+surface = flat
+corners = 0.3
+labels = upper
+section_colors = F0E4C6
+title_color = F0E4C6
+switch_on = E8761E
+
+; ---- the window is cut to the shape of the knot ----
+window_shape = frame
+frame_inner = 64, 60, 56, 60
+background_image = parchment.png
+background_mode = tile
+title_height = 112
+title_align = left
+title_x = 246
+title_y = 64
+back_x = 218
+button_spacing = 50
+buttons_right = 113
+buttons_y = 64
+side_margin = 124
+side_top = 240
+side_bottom = 198
+footer = 132
+footer_behind = no
+min_height = 708
+
+; ---- room for the plaques and the looped corners ----
+label_gap = 13
+card_gap = 6
+strip_gap = 8
+
+; ---- the level meter: small flames, one in every step (19 in the List); in the Console one tall flame with 10 steps ----
+meter_thickness = 22
+meter_step = 12
+meter_thickness_console = 21
+meter_step_console = 19
+meter_frames = 6
+meter_fps = 9
+
+[fonts]
+text = Segoe UI
+title = Palatino Linotype, Georgia
+numbers = Segoe UI Semibold, Segoe UI
+label_size = 12
+bold = yes
+
+[particles]
+images = spark1.png, spark2.png, spark1.png
+count = 8
+size = 14
+speed = -34
+drift = 3
+sway = 12
+spin = no
+opacity = 95
+content_opacity = 10
+fade = path
+
+[skin]
+scale = 2
+side_left = side_left.png
+side_left_mode = tile
+side_right = side_right.png
+side_right_mode = tile
+header = header.png
+header_slice = 0, 520, 0, 520
+header_mode = tile
+footer = footer.png
+footer_slice = 0, 488, 0, 472
+footer_mode = tile
+title_mixer = title_mixer.png
+title_settings = title_settings.png
+btn_close = btn_close.png
+btn_close_hot = btn_close_hot.png
+btn_settings = btn_settings.png
+btn_settings_hot = btn_settings_hot.png
+btn_back = btn_back.png
+btn_back_hot = btn_back_hot.png
+btn_console = btn_console.png
+btn_console_hot = btn_console_hot.png
+btn_list = btn_list.png
+btn_list_hot = btn_list_hot.png
+card = card.png
+card_slice = 48
+card_outset = 15
+card_edges = tile
+card_mode = tile
+tile = tile.png
+tile_slice = 18
+button = button.png
+button_slice = 16
+button_hot = button_hot.png
+button_hot_slice = 16
+button_pressed = button_pressed.png
+button_pressed_slice = 16
+field = field.png
+field_slice = 12
+selected = selected.png
+selected_slice = 14
+hover = hover.png
+hover_slice = 14
+section = section.png
+section_slice = 0, 42, 0, 42
+section_outset = 5, 23, 6, 23
+tabs = plate.png
+tabs_slice = 32
+tabs_mode = tile
+tabs_edges = tile
+tabs_outset = 5
+plate = plate.png
+plate_slice = 32
+plate_mode = tile
+plate_edges = tile
+plate_outset = 5
+tab = tab.png
+tab_slice = 0, 24, 0, 24
+separator = separator.png
+separator_slice = 0, 34, 0, 34
+track = track.png
+track_slice = 0, 8, 0, 8
+fill = fill.png
+fill_slice = 0, 8, 0, 8
+fill_mode = tile
+knob = knob.png
+fader = fader.png
+switch_on = switch_on.png
+switch_off = switch_off.png
+radio_on = radio_on.png
+radio_off = radio_off.png
+meter_bar = meter_bar.png
+meter_bar_off = meter_bar_off.png
+meter_bar_v = meter_bar_v.png
+meter_bar_v_off = meter_bar_v_off.png
+
+[decorations]
+; the burnt part of the parchment, joined side by side for wide windows
+burnt1 = image:burnt.png, back-bottom-left, 0, 0, 300
+burnt2 = image:burnt_wide.png, back-bottom-left, 800, 0, 300
+; the hearth: two rows of flames in one picture, cut along the lower loops: 120 px = three knots, so the cut fits in every window size
+fire = image:fire.png, front-bottom-fill, 16, -70, 100, 100, 12, 9
+; low flames that lead into the two corners
+fire_l = image:fire_left.png, front-bottom-left, 96, -70, 120, 100, 12, 9
+fire_r = image:fire_right.png, front-bottom-right, -96, -70, 120, 100, 12, 9

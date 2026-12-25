@@ -1,0 +1,6 @@
+# made by build.cmd
+/LiteMixer.exe
+/dist/
+/obj/
+/res/themes.rc
+.vs/

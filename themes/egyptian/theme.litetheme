@@ -1,0 +1,170 @@
+﻿; =============================================================================
+;  EGYPTIAN - "The Gate of Stars"                       needs LiteMixer 1.4
+; =============================================================================
+;  The window IS a temple gate at nightfall: a striped cornice with the winged sun,
+;  two painted papyrus columns with golden cobras, and a lotus ledge. The desktop shows
+;  beside the columns; sky, stars and pyramids exist only between them.
+;  All pictures were made in code (tools\themeart\egyptian\egypt.py), nothing was downloaded.
+;  The signs on beam and columns are real: ankh = life, djed = stability, was = dominion.
+; =============================================================================
+[theme]
+name = Egyptian
+author = LiteMixer
+description = A temple gate at nightfall: cobra columns, a winged sun, jewel meters
+format = 1
+preview = preview.png
+
+[colors]
+background = 141926
+panels = 1C2438
+accent = F7C65A
+fills = E0A63A
+text = F8EDD6
+muted = C4B595
+meter = 2BBFAF
+warning = FFB347
+
+[style]
+surface = flat
+corners = 0.4
+labels = upper
+section_colors = FFEFC4
+title_color = FFE09A
+switch_on = E0A63A
+window_shape = frame
+frame_inner = 90, 38, 24, 38
+title_height = 104
+title_x = 20
+title_y = 80
+title_align = left
+back_x = 40
+button_spacing = 42
+buttons_right = 23
+buttons_y = 80
+side_margin = 76
+side_top = 98
+side_bottom = 42
+footer = 112
+footer_behind = no
+min_height = 580
+background_image = sky.png
+background_mode = tile
+label_gap = 11
+card_gap = 8
+strip_gap = 4
+; feather meters: 19 cells in the List, 15 in the Console
+meter_thickness = 14
+meter_step = 12
+meter_thickness_console = 14
+meter_step_console = 12
+meter_frames = 4
+meter_fps = 5
+
+[fonts]
+text = Segoe UI
+title = Constantia, Georgia
+numbers = Segoe UI Semibold, Segoe UI
+label_size = 12
+bold = yes
+
+[particles]
+images = dust.png, dust.png, glint.png
+count = 18
+size = 11
+speed = 5
+drift = 6
+sway = 14
+spin = no
+opacity = 80
+content_opacity = 14
+fade = twinkle
+
+[skin]
+scale = 2
+side_left = side_left.png
+side_left_slice = 359, 0, 285, 0
+side_left_mode = tile
+side_right = side_right.png
+side_right_slice = 359, 0, 285, 0
+side_right_mode = tile
+header = header.png
+header_slice = 0, 400, 0, 400
+header_mode = tile
+footer = footer.png
+footer_slice = 0, 64, 0, 64
+footer_mode = tile
+title_mixer = title_mixer.png
+title_settings = title_settings.png
+btn_close = btn_close.png
+btn_close_hot = btn_close_hot.png
+btn_settings = btn_settings.png
+btn_settings_hot = btn_settings_hot.png
+btn_console = btn_console.png
+btn_console_hot = btn_console_hot.png
+btn_list = btn_list.png
+btn_list_hot = btn_list_hot.png
+btn_back = btn_back.png
+btn_back_hot = btn_back_hot.png
+card = card.png
+card_slice = 53, 47, 53, 47
+card_outset = 11.5, 8.5, 11.5, 8.5
+card_edges = tile
+tile = tile.png
+tile_slice = 22
+tile_outset = 3
+section = section.png
+section_slice = 0, 50, 0, 44
+section_outset = 13, 29, 13, 21
+button = button.png
+button_slice = 24
+button_outset = 4
+button_hot = button_hot.png
+button_hot_slice = 24
+button_hot_outset = 4
+button_pressed = button_pressed.png
+button_pressed_slice = 24
+button_pressed_outset = 4
+field = field.png
+field_slice = 12
+selected = selected.png
+selected_slice = 12
+hover = hover.png
+hover_slice = 12
+tabs = tabs.png
+tabs_slice = 34
+tabs_outset = 10, 9, 10, 9
+note = tabs.png
+note_slice = 34
+note_outset = 6, 9, 6, 9
+tab = tab.png
+tab_slice = 20
+separator = separator.png
+separator_slice = 0, 56, 0, 56
+track = track.png
+track_slice = 0, 16, 0, 16
+fill = fill.png
+fill_slice = 0, 12, 0, 12
+knob = knob.png
+fader = fader.png
+switch_on = switch_on.png
+switch_off = switch_off.png
+radio_on = radio_on.png
+radio_off = radio_off.png
+meter_bar = meter_bar.png
+meter_bar_off = meter_bar_off.png
+meter_bar_v = meter_bar_v.png
+meter_bar_v_off = meter_bar_v_off.png
+
+[decorations]
+; the sky picture holds the stars; the beam throws a shadow on them, the evening glow covers them near the ground
+shade = image:shade.png, back-top-left, 0, 0, 340
+glow = image:horizon.png, back-bottom-left, 0, -30, 440
+; the small group stands exactly behind the big one in the List and beside it in the wider Console
+far = image:pyramids_far.png, back-bottom-right, -133, -52, 86
+pyramids = image:pyramids.png, back-bottom-left, 133, -52, 86
+dunes1 = image:dunes.png, back-bottom-left, 0, -24, 75
+dunes2 = image:dunes.png, back-bottom-left, 1008, -24, 75
+palmL = image:palms.png, back-bottom-left, 58, -32, 94
+palmR = image:palms.png, back-bottom-right, -58, -32, 94
+sun = image:winged_sun.png, front-top-center, 0, 1, 66
+sunglow = image:sun_glow.png, front-top-center, 0, -10, 66, 100, 12

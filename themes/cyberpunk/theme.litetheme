@@ -1,0 +1,156 @@
+; =============================================================================
+;  Cyberpunk - "The Hologram"                              needs LiteMixer 1.4
+; =============================================================================
+;  A small projector lies on the desktop and beams the mixer into the air.
+;  There is no frame: every panel floats free, your desktop shows in between,
+;  and a moth made of neon light has landed on the title.
+;  Pink = volume and exit, blue = on, amber = muted or too loud.
+;  All pictures were made in code for this theme (tools/themeart/cyberpunk).
+
+[theme]
+name = Cyberpunk
+author = LiteMixer
+description = A pocket projector beams the mixer into the air, and a neon moth has landed on it
+format = 1
+preview = preview.png
+
+[colors]
+background = 0A1C2E
+panels = 0F2740
+accent = 3CE0F5
+fills = FF2F77
+text = F1F8FF
+muted = A6BFD3
+meter = 3CE0F5
+warning = FFB347
+
+[style]
+surface = flat
+corners = 0.3
+labels = upper
+section_colors = BDF6FF
+glow = 19D8F0
+glow_size = 4
+title_color = FF8DB4
+switch_on = 19D8F0
+
+window_shape = frame
+frame_inner = 0, 0, 0, 0
+background_image = beam.png
+background_image_console = beam_wide.png
+background_mode = stretch
+side_margin = 32
+title_height = 84
+title_x = 172
+title_y = 59
+back_x = 186
+button_spacing = 37
+buttons_right = 27
+buttons_y = 60
+footer = 116
+min_height = 480
+
+label_gap = 3
+card_gap = 6
+strip_gap = 4
+meter_thickness = 12
+meter_step = 8
+meter_thickness_console = 12
+meter_step_console = 8
+meter_frames = 4
+meter_fps = 6
+
+[fonts]
+text = Bahnschrift, Segoe UI
+title = Bahnschrift, Segoe UI
+numbers = Bahnschrift, Segoe UI
+label_size = 12
+bold = yes
+
+[particles]
+images = cube1.png, cube1.png, cube2.png
+area = window
+count = 8
+size = 20
+speed = -26
+drift = 0
+sway = 8
+spin = no
+opacity = 95
+content_opacity = 22
+fade = path
+
+[skin]
+scale = 2
+card = card.png
+card_slice = 88, 92, 88, 88
+card_outset = 8, 18, 14, 14
+strip = strip.png
+strip_slice = 64, 56, 74, 48
+strip_outset = 6, 12, 14, 8
+tile = tile.png
+tile_slice = 34, 40, 46, 36
+tile_outset = 3, 8, 9, 4
+section = section.png
+section_slice = 18, 24, 16, 16
+section_outset = 5, 14, 5, 11
+tab = tab.png
+tab_slice = 22, 18, 22, 22
+button = button.png
+button_slice = 22
+button_outset = 2
+button_hot = button_hot.png
+button_hot_slice = 22
+button_hot_outset = 2
+button_pressed = button_pressed.png
+button_pressed_slice = 22
+button_pressed_outset = 2
+field = field.png
+field_slice = 14
+selected = selected.png
+selected_slice = 16
+hover = hover.png
+hover_slice = 16
+tabs = tabs.png
+tabs_slice = 28
+tabs_outset = 3
+plate = plate.png
+plate_slice = 28
+plate_outset = 3
+separator = separator.png
+separator_slice = 0, 52, 0, 52
+separator_mode = tile
+track = track.png
+fill = fill.png
+fill_slice = 0, 8, 0, 20
+knob = knob.png
+fader = fader.png
+switch_on = switch_on.png
+switch_off = switch_off.png
+radio_on = radio_on.png
+radio_off = radio_off.png
+meter_bar = meter_on.png
+meter_bar_off = meter_off.png
+meter_bar_v = meter_v_on.png
+meter_bar_v_off = meter_v_off.png
+header = header.png
+header_slice = 0, 320, 0, 330
+title_mixer = title_mixer.png
+title_settings = title_settings.png
+btn_close = btn_close.png
+btn_close_hot = btn_close_hot.png
+btn_settings = btn_settings.png
+btn_settings_hot = btn_settings_hot.png
+btn_back = btn_back.png
+btn_back_hot = btn_back_hot.png
+btn_console = btn_console.png
+btn_console_hot = btn_console_hot.png
+btn_list = btn_list.png
+btn_list_hot = btn_list_hot.png
+icon_speaker_off = icon_speaker_off.png
+icon_mic_off = icon_mic_off.png
+
+[decorations]
+projector = image:projector.png, front-bottom-center, 0, 4, 180
+pulse = image:pulse.png, front-bottom-center, 0, -34, 92, 100, 8
+moth = image:moth.png, front-top-left, 0, 0, 100, 100, 6, 3

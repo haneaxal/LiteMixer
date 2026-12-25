@@ -1,0 +1,149 @@
+; =============================================================================
+;  Red Pillars - a Chinese palace hall for LiteMixer (needs LiteMixer 1.4)
+; =============================================================================
+;  The window IS the building: a glazed golden roof with the title beam, two red
+;  lacquer pillars with gilded dragons, and a marble step above the sea waves.
+;  Outside them you see your desktop. All pictures are original and made in code
+;  (tools\themeart\chinese\redpillars.py). They are drawn at twice their size.
+;  Keep this file and its pictures in one folder when you import it.
+; =============================================================================
+[theme]
+name = Red Pillars
+author = LiteMixer
+description = A palace hall at night: two golden dragons guard a flaming pearl
+format = 1
+preview = preview.png
+
+[colors]
+background = 1C0A08
+panels = 241110
+accent = F6B94A
+fills = E8A838
+text = FCF0D8
+muted = CDB48A
+meter = FFC040
+warning = FF6A3C
+
+[style]
+surface = flat
+corners = 0.4
+labels = upper
+section_colors = FFE3A0
+title_color = FFD77A
+switch_on = B0101A
+
+; ---- the window is cut to the shape of the building ----
+window_shape = frame
+frame_inner = 90, 50, 40, 50
+title_height = 106
+title_align = center
+title_y = 88
+buttons_y = 88
+button_spacing = 66
+buttons_right = 17
+back_x = 50
+side_margin = 84
+side_top = 104
+side_bottom = 58
+header = 0
+footer = 60
+min_height = 700
+background_image = hall.png
+background_mode = tile
+
+; ---- room for the plaques and frames ----
+label_gap = 12
+card_gap = 10
+strip_gap = 6
+
+; ---- the level meter: a string of lanterns with a living flame ----
+meter_thickness = 16
+meter_step = 15.2
+meter_thickness_console = 18
+meter_step_console = 19
+meter_frames = 4
+meter_fps = 7
+
+[fonts]
+text = Segoe UI
+title = Constantia, Georgia
+numbers = Segoe UI Semibold, Segoe UI
+title_size = 16
+label_size = 12.5
+bold = yes
+
+[skin]
+scale = 2
+side_left = pillar_left.png
+side_left_slice = 486, 0, 421, 0
+side_left_mode = tile
+side_right = pillar_right.png
+side_right_slice = 486, 0, 421, 0
+side_right_mode = tile
+header = roof.png
+header_slice = 0, 304, 0, 304
+header_mode = tile
+footer = footer.png
+footer_slice = 0, 126, 0, 126
+footer_mode = tile
+title_mixer = title_mixer.png
+title_settings = title_settings.png
+btn_close = btn_close.png
+btn_close_hot = btn_close_hot.png
+btn_settings = btn_settings.png
+btn_settings_hot = btn_settings_hot.png
+btn_back = btn_back.png
+btn_back_hot = btn_back_hot.png
+btn_console = btn_console.png
+btn_console_hot = btn_console_hot.png
+btn_list = btn_list.png
+btn_list_hot = btn_list_hot.png
+card = card.png
+card_slice = 46
+card_outset = 5
+tile = tile.png
+tile_slice = 12
+button = button.png
+button_slice = 18
+button_hot = button_hot.png
+button_hot_slice = 18
+button_pressed = button_pressed.png
+button_pressed_slice = 18
+section = section.png
+section_slice = 20
+section_outset = 6, 11, 7, 10
+plate = plate.png
+plate_slice = 16
+plate_outset = 5
+tabs = tabs.png
+tabs_outset = 4
+tab = tab.png
+tab_slice = 14
+field = field.png
+field_slice = 12
+selected = selected.png
+selected_slice = 12
+hover = hover.png
+hover_slice = 12
+separator = separator.png
+separator_slice = 0, 90, 0, 90
+track = track.png
+track_slice = 0, 22, 0, 22
+fill = fill.png
+fill_slice = 0, 16, 0, 16
+knob = knob.png
+fader = fader.png
+switch_on = switch_on.png
+switch_off = switch_off.png
+radio_on = radio_on.png
+radio_off = radio_off.png
+meter_off = meter_off.png
+meter_low = meter_low.png
+meter_mid = meter_mid.png
+meter_high = meter_high.png
+
+[decorations]
+board = image:board.png, front-top-center, 0, 65, 46
+pearl = image:pearl.png, front-top-center, 0, 0, 56, 100, 6
+lantern1 = image:lantern.png, front-top-right, -98, 104, 47, 100, 6
+lantern2 = image:lantern.png, front-top-right, -130, 104, 47, 100, 6

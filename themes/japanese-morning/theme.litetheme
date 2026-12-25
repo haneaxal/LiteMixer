@@ -1,0 +1,169 @@
+; =============================================================================
+;  Japanese Morning - a wine lacquer gate and a golden screen (needs LiteMixer 1.4)
+; =============================================================================
+;  The window IS the gate: a curved gable over a wine-red lacquer beam, two square
+;  posts strewn with cut gold leaf, a silk cord with tassels. Between the posts
+;  stands a folding screen of gold leaf in the morning mist, with a cherry branch
+;  that grows in from the right. The panels are ivory silk.
+;  Outside the gate you see your desktop. All pictures are original and made in code
+;  (tools\themeart\sakura\morning.py). They are drawn at twice their size.
+;  Keep this file and its pictures in one folder when you import it.
+; =============================================================================
+[theme]
+name = Japanese Morning
+author = LiteMixer
+description = A wine lacquer gate, a golden screen in the morning mist, coral beads and silk
+format = 1
+preview = preview.png
+
+[colors]
+background = F6E6D0
+panels = FAEBD7
+accent = 9A1F34
+fills = A53340
+text = 3A1519
+muted = 5E4238
+meter = A23A44
+warning = A8480C
+[style]
+surface = flat
+corners = 0.7
+labels = upper
+section_colors = F8DFA8
+title_color = F6D48C
+switch_on = A53340
+
+; ---- the window is cut to the shape of the gate ----
+window_shape = frame
+frame_inner = 66, 48, 24, 48
+title_height = 80
+title_align = left
+title_x = 86
+title_y = 57
+back_x = 84
+button_spacing = 37
+buttons_right = 73
+buttons_y = 58
+side_margin = 78
+side_top = 62
+side_bottom = 35
+header = 70
+footer = 72
+min_height = 780
+background_image = screen.png
+background_mode = tile
+
+label_gap = 8
+card_gap = 6
+strip_gap = 6
+
+; ---- the level meter: a string of polished coral beads ----
+meter_thickness = 20
+meter_step = 15.2
+meter_thickness_console = 18
+meter_step_console = 15.8
+meter_frames = 4
+meter_fps = 5
+
+[fonts]
+text = Segoe UI Semibold, Segoe UI
+title = Segoe UI Semibold, Segoe UI
+numbers = Segoe UI Semibold, Segoe UI
+title_size = 16
+label_size = 11.5
+bold = yes
+
+[particles]
+images = petal1.png, petal2.png, petal3.png
+count = 10
+size = 12
+speed = 14
+drift = 7
+sway = 22
+spin = yes
+opacity = 95
+content_opacity = 0
+fade = none
+
+[skin]
+scale = 2
+side_left = post_left.png
+side_left_slice = 640, 0, 488, 0
+side_left_mode = tile
+side_right = post_right.png
+side_right_slice = 640, 0, 488, 0
+side_right_mode = tile
+header = header.png
+header_slice = 0, 412, 0, 412
+footer = sill.png
+footer_slice = 0, 130, 0, 130
+title_mixer = title_mixer.png
+title_settings = title_settings.png
+btn_close = btn_close.png
+btn_close_hot = btn_close_hot.png
+btn_settings = btn_settings.png
+btn_settings_hot = btn_settings_hot.png
+btn_back = btn_back.png
+btn_back_hot = btn_back_hot.png
+btn_console = btn_console.png
+btn_console_hot = btn_console_hot.png
+btn_list = btn_list.png
+btn_list_hot = btn_list_hot.png
+card = card.png
+card_slice = 28
+card_outset = 6
+card_mode = tile
+tile = tile.png
+tile_slice = 18
+button = button.png
+button_slice = 28
+button_outset = 3
+button_hot = button_hot.png
+button_hot_slice = 28
+button_hot_outset = 3
+button_pressed = button_pressed.png
+button_pressed_slice = 28
+button_pressed_outset = 3
+section = section.png
+section_slice = 18, 22, 26, 22
+section_outset = 4, 13, 8, 13
+tabs = plate.png
+tabs_slice = 24
+tabs_outset = 4
+plate = plate.png
+plate_slice = 24
+plate_outset = 4
+tab = tab.png
+tab_slice = 24
+tab_outset = 3
+field = field.png
+field_slice = 14
+selected = selected.png
+selected_slice = 14
+hover = hover.png
+hover_slice = 14
+separator = separator.png
+separator_slice = 0, 160, 0, 160
+track = track.png
+track_slice = 0, 24, 0, 24
+fill = fill.png
+fill_slice = 0, 16, 0, 16
+fill_mode = tile
+knob = knob.png
+fader = fader.png
+switch_on = switch_on.png
+switch_off = switch_off.png
+radio_on = radio_on.png
+radio_off = radio_off.png
+meter_bar = meter_bar.png
+meter_bar_off = meter_bar_off.png
+meter_bar_v = meter_bar_v.png
+meter_bar_v_off = meter_bar_v_off.png
+
+[decorations]
+sun = image:sun.png, back-top-left, 84, -34, 160
+mist1 = image:mist.png, back-bottom-left, 0, 0, 240
+gable = image:gable.png, front-top-center, 0, 0, 90
+branch = image:branch.png, front-top-right, 0, 80, 306
+fallen1 = image:fallen_l.png, front-bottom-left, 92, -26, 30
+fallen2 = image:fallen_r.png, front-bottom-right, -92, -26, 30

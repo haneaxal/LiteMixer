@@ -1,0 +1,27 @@
+; LiteMixer's original look: soft, raised "neumorphic" surfaces.
+; Built into LiteMixer.exe. See "How to make a LiteMixer theme".
+
+[theme]
+name = Soft
+author = LiteMixer
+description = Soft raised surfaces with gentle shadows
+format = 1
+
+[colors]
+background = E7ECF4
+panels     = E0E6F0
+accent     = D92B13
+fills      = F28B3C
+text       = 2C3850
+muted      = 56627A
+meter      = 178A46
+warning    = A85200
+
+[style]
+surface = soft
+labels  = upper
+
+[fonts]
+text    = Inter, Segoe UI
+title   = Space Mono, Cascadia Mono, Consolas
+numbers = Space Mono, Cascadia Mono, Consolas

@@ -1,0 +1,169 @@
+; =============================================================================
+;  Japanese Night - a lacquer gate under the full moon (needs LiteMixer 1.4)
+; =============================================================================
+;  The window IS the gate: a plum-black lacquer beam with upswept ends, two posts
+;  with gold and mother-of-pearl flowers set into them, gilt fittings. Between the
+;  posts you see the moon over a still lake; a cherry branch grows in from the left.
+;  Outside the gate you see your desktop. All pictures are original and made in code
+;  (tools\themeart\sakura\night.py). They are drawn at twice their size.
+;  Keep this file and its pictures in one folder when you import it.
+; =============================================================================
+[theme]
+name = Japanese Night
+author = LiteMixer
+description = A lacquer gate under the full moon, with a cherry branch and petals of light
+format = 1
+preview = preview.png
+
+[colors]
+background = 26121F
+panels = 21101F
+accent = F0BE6C
+fills = DDA648
+text = FBEFEA
+muted = D3BAC7
+meter = F3A0B0
+warning = FFA24E
+
+[style]
+surface = flat
+corners = 0.7
+labels = upper
+section_colors = F6D79A
+title_color = F6D48C
+switch_on = 9C2A24
+
+; ---- the window is cut to the shape of the gate ----
+window_shape = frame
+frame_inner = 60, 48, 24, 48
+title_height = 74
+title_align = left
+title_x = 86
+title_y = 51
+back_x = 84
+button_spacing = 37
+buttons_right = 73
+buttons_y = 50
+side_margin = 78
+side_top = 56
+side_bottom = 35
+header = 70
+footer = 72
+min_height = 780
+background_image = sky.png
+background_image_console = sky_wide.png
+background_mode = stretch
+
+label_gap = 8
+card_gap = 6
+strip_gap = 6
+
+; ---- the level meter: a row of petals lit from inside ----
+meter_thickness = 20
+meter_step = 12
+meter_thickness_console = 18
+meter_step_console = 12.6
+meter_frames = 4
+meter_fps = 5
+
+[fonts]
+text = Segoe UI Semibold, Segoe UI
+title = Segoe UI Semibold, Segoe UI
+numbers = Segoe UI Semibold, Segoe UI
+title_size = 16
+label_size = 11.5
+bold = yes
+
+[particles]
+images = petal1.png, petal2.png, petal3.png
+count = 12
+size = 12
+speed = 14
+drift = 7
+sway = 22
+spin = yes
+opacity = 95
+content_opacity = 0
+fade = none
+
+[skin]
+scale = 2
+side_left = post_left.png
+side_left_slice = 740, 0, 368, 0
+side_left_mode = tile
+side_right = post_right.png
+side_right_slice = 740, 0, 368, 0
+side_right_mode = tile
+header = header.png
+header_slice = 0, 412, 0, 412
+footer = sill.png
+footer_slice = 0, 130, 0, 130
+title_mixer = title_mixer.png
+title_settings = title_settings.png
+btn_close = btn_close.png
+btn_close_hot = btn_close_hot.png
+btn_settings = btn_settings.png
+btn_settings_hot = btn_settings_hot.png
+btn_back = btn_back.png
+btn_back_hot = btn_back_hot.png
+btn_console = btn_console.png
+btn_console_hot = btn_console_hot.png
+btn_list = btn_list.png
+btn_list_hot = btn_list_hot.png
+card = card.png
+card_slice = 28
+card_outset = 6
+card_mode = tile
+tile = tile.png
+tile_slice = 18
+button = button.png
+button_slice = 28
+button_outset = 3
+button_hot = button_hot.png
+button_hot_slice = 28
+button_hot_outset = 3
+button_pressed = button_pressed.png
+button_pressed_slice = 28
+button_pressed_outset = 3
+section = section.png
+section_slice = 18, 22, 26, 22
+section_outset = 4, 13, 8, 13
+tabs = plate.png
+tabs_slice = 24
+tabs_outset = 4
+plate = plate.png
+plate_slice = 24
+plate_outset = 4
+tab = tab.png
+tab_slice = 24
+tab_outset = 3
+field = field.png
+field_slice = 14
+selected = selected.png
+selected_slice = 14
+hover = hover.png
+hover_slice = 14
+separator = separator.png
+separator_slice = 0, 160, 0, 160
+track = track.png
+track_slice = 0, 24, 0, 24
+fill = fill.png
+fill_slice = 0, 12, 0, 18
+knob = knob.png
+fader = fader.png
+switch_on = switch_on.png
+switch_off = switch_off.png
+radio_on = radio_on.png
+radio_off = radio_off.png
+meter_bar = meter_bar.png
+meter_bar_off = meter_bar_off.png
+meter_bar_v = meter_bar_v.png
+meter_bar_v_off = meter_bar_v_off.png
+
+[decorations]
+moon = image:moon.png, back-top-right, 3, -93, 282
+lake = image:lake.png, back-bottom-right, 0, 0, 170
+glints = image:glints.png, front-bottom-right, -83, -40, 42, 90, 8, 4
+branch = image:branch.png, front-top-left, 0, 74, 292
+fallen1 = image:fallen_l.png, front-bottom-left, 84, -26, 30
+fallen2 = image:fallen_r.png, front-bottom-right, -84, -26, 30

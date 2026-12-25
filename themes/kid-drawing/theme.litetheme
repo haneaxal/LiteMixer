@@ -1,0 +1,57 @@
+; "Kid drawing" — LiteMixer drawn with pencil and crayons on notebook paper.
+; Built into LiteMixer.exe. See "How to make a LiteMixer theme".
+
+[theme]
+name = Kid drawing
+author = LiteMixer
+description = Pencil lines, crayon fills and doodles on notebook paper
+format = 1
+
+[colors]
+background = FEFEFC
+panels     = FFFFFF
+accent     = E5383B
+fills      = F4842D
+text       = 2E2E2E
+muted      = 5E5E5E
+meter      = 3FA65A
+warning    = B35C00
+
+[style]
+surface        = sketch
+ink            = 2E2E2E
+ink_width      = 1.4
+wobble         = 1
+fill           = crayon
+knob           = ball
+switch_knob    = smiley
+switch_on      = 3FA65A
+selection      = circle
+highlight      = FFD43B
+section_colors = E5383B, 3FA65A, 2F7FD8, 7B4FD6, F4842D
+labels         = normal
+paper          = ruled
+footer         = 46
+
+[fonts]
+; Gloria Hallelujah / Patrick Hand are used if installed; otherwise Windows' own handwriting fonts.
+text       = Patrick Hand, Ink Free, Segoe Print, Comic Sans MS
+title      = Gloria Hallelujah, Segoe Print, Ink Free, Comic Sans MS
+numbers    = Patrick Hand, Ink Free, Segoe Print, Comic Sans MS
+scale      = 1.12
+title_size = 15
+label_size = 15
+bold       = no
+
+[decorations]
+sun      = doodle:sun, title-left, 4, 0, 30
+cloud    = doodle:cloud, title-center, 10, 2, 22
+rainbow  = doodle:rainbow, title-right, -4, 2, 22
+grass    = doodle:grass, footer-fill, 0, 0, 12
+house    = doodle:house, footer-left, 6, -4, 40
+tree     = doodle:tree, footer-left, 54, -4, 36
+flower1  = doodle:flower, footer-center, -26, -4, 26
+heart    = doodle:heart, footer-center, 6, -18, 14
+flower2  = doodle:flower:7B9CF2, footer-center, 32, -4, 22
+star     = doodle:star, footer-right, -60, -20, 18
+cloud2   = doodle:cloud, footer-right, -4, -14, 22
