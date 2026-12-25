@@ -20,7 +20,7 @@ Made by **Hane Axal**
 
 ## Install
 
-1. Download **[LiteMixer-Setup.exe](../../releases/latest)** from the Releases page.
+1. Download **[LiteMixer-Setup.exe](https://github.com/haneaxal/LiteMixer/raw/download/LiteMixer-Setup.exe)** (version 1.4, 19 MB).
 2. Open it, choose where to install, and click Install. You don't need admin rights.
 3. Press **Ctrl + Alt + M**, or click the LiteMixer icon next to the clock.
 
